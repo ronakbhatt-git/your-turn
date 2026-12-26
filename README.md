@@ -27,7 +27,8 @@ The day ends at midnight on a date that means something to the audience. Here it
 2. In `src/s2.js`, search for `Telra` and replace the two lines there with your own: `2021: Telra Institute is founded.` and `Summer 2028: its first class graduates.`
 3. If your first line isn't about 2021, search for `fl(2021.4` in the same file and change both the date and the label.
 
-To rebuild: put the folder at /root/w (the scripts use that path), create trk, seg, sh and out folders, and turn the two tracks in `music/` into 48 kHz stereo WAV files: `ffmpeg -i "music/Queen of Arenas.mp3" -ar 48000 -ac 2 trk/a.wav` (part 1, 100 BPM) and `ffmpeg -i "music/Line Continues.mp3" -ar 48000 -ac 2 trk/b.wav` (part 2, 84 BPM). Run pv.sh once to write info.json, then render.mjs, then join.py. Join the clips in list.txt with ffmpeg and add out/tracks.wav. It needs Node with Playwright, Chrome, ffmpeg, and Python with numpy, scipy.
+## Rebuild the video
+Put the folder at /root/w (the scripts use that path), create trk, seg, sh and out folders, and turn the two tracks in `music/` into 48 kHz stereo WAV files: `ffmpeg -i "music/Queen of Arenas.mp3" -ar 48000 -ac 2 trk/a.wav` (part 1, 100 BPM) and `ffmpeg -i "music/Line Continues.mp3" -ar 48000 -ac 2 trk/b.wav` (part 2, 84 BPM). Run pv.sh once to write info.json, then render.mjs, then join.py. Join the clips in list.txt with ffmpeg and add out/tracks.wav. It needs Node with Playwright, Chrome, ffmpeg, and Python with numpy, scipy.
 
 ## Version 6
 Every object is a 3D line model with a moving camera. `src/g3.js` is the 3D engine (WebGL2), `models.js`, `models2.js` and `models3.js` hold the scenes, and `cards3.js` holds the invention cards. They load after `s3.js` and replace the older flat drawings. Render with `SEG=/root/w/seg_v6 node render.mjs`, then join with `list.txt`.
