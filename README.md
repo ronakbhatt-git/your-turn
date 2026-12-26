@@ -29,6 +29,8 @@ Labelled sizes come from published sources. Proportions without a label were dra
 Map outlines: Natural Earth. Life expectancy and population by country (data/): Gapminder. Graph numbers: Our World in Data, NHGRI, and Nordhaus and Ridley. The bundled fonts are under the SIL Open Font License; each font file carries its own copyright and license notice.
 
 ## License
+Copyright 2026 @RonakatHome.
+
 You are free to share this, change it and make derivative works, including commercial ones, as long as you credit the source. This is the Creative Commons Attribution 4.0 license (CC BY 4.0). The full text is in LICENSE, and at https://creativecommons.org/licenses/by/4.0/.
 
 Suggested credit: "Your Turn" by [@RonakatHome on X](https://x.com/RonakatHome), CC BY 4.0. If you changed something, say so.
